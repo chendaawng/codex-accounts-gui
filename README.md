@@ -1,5 +1,7 @@
 # Codex Accounts GUI
 
+[English](README.en.md) | 中文
+
 给 [`codex-accounts`](https://github.com/wikty/codex-accounts) 套一个 macOS 图形界面：
 查看多个 OpenAI 账号的 5 小时 / 每周额度、一键切换、统计用量。
 
