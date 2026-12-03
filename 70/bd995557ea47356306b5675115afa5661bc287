@@ -1,0 +1,18 @@
+.github/workflows/ci.yml
+  h_96584103fc3385 1-27
+README.en.md
+  h_96584103fc3385 1-76
+README.md
+  h_96584103fc3385 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "70bd995557ea47356306b5675115afa5661bc287",
+  "prompts": {},
+  "humans": {
+    "h_96584103fc3385": {
+      "author": "chendaawng <363400043+chendaawng@users.noreply.github.com>"
+    }
+  }
+}
