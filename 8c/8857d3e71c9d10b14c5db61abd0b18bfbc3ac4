@@ -1,0 +1,24 @@
+LICENSE
+  h_aa9c7c2d45ba89 1-21
+.gitignore
+  h_aa9c7c2d45ba89 1-7
+app.py
+  h_aa9c7c2d45ba89 1-484
+requirements.txt
+  h_aa9c7c2d45ba89 1
+scripts/build-app.sh
+  h_aa9c7c2d45ba89 1-53
+README.md
+  h_aa9c7c2d45ba89 1-70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8c8857d3e71c9d10b14c5db61abd0b18bfbc3ac4",
+  "prompts": {},
+  "humans": {
+    "h_aa9c7c2d45ba89": {
+      "author": "zhchen4 <zhchen4@leqee.com>"
+    }
+  }
+}
