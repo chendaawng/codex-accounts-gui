@@ -33,8 +33,16 @@
 
 ## 安装
 
+**一键安装**（克隆 + 建虚拟环境 + 生成 `~/Applications/Codex Accounts.app`）：
+
 ```bash
-git clone https://github.com/<you>/codex-accounts-gui.git
+curl -fsSL https://raw.githubusercontent.com/chendaawng/codex-accounts-gui/main/scripts/install.sh | bash
+```
+
+**手动安装**：
+
+```bash
+git clone https://github.com/chendaawng/codex-accounts-gui.git
 cd codex-accounts-gui
 python3 -m venv .venv
 ./.venv/bin/pip install -r requirements.txt

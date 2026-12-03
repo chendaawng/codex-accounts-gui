@@ -35,6 +35,14 @@ comes from that CLI.
 
 ## Install
 
+**One-liner** (clones, creates a venv, builds `~/Applications/Codex Accounts.app`):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/chendaawng/codex-accounts-gui/main/scripts/install.sh | bash
+```
+
+**Manual**:
+
 ```bash
 git clone https://github.com/chendaawng/codex-accounts-gui.git
 cd codex-accounts-gui
